@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b65">
+  <meta name="description" content="Smile India Health Education student portal">
+  <title>Smile India Health Education</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-icon">✚</span><span><b>SMILE INDIA</b><small>HEALTH EDUCATION</small></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="nav"><a href="#home">Home</a><a href="#courses">Courses</a><a href="#services">Student Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <button class="btn btn-light top-login" data-open="login">Student Login</button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <span class="eyebrow">LEARN • TRAIN • GROW</span>
+    <h1>Build Your Future in <em>Health Education</em></h1>
+    <p>Explore learning opportunities, manage your student services and stay connected with Smile India Health Education.</p>
+    <div class="hero-actions"><button class="btn btn-primary" data-open="admission">Apply for Admission</button><a class="btn btn-outline" href="#courses">Explore Courses</a></div>
+    <div class="trust"><span>✓ Student-focused learning</span><span>✓ Accessible online services</span></div>
+  </div>
+  <div class="hero-card">
+    <div class="circle">✚</div><p class="card-kicker">STUDENT PORTAL</p><h2>Your learning journey starts here.</h2>
+    <div class="quick-stats"><div><b>01</b><small>Register</small></div><div><b>02</b><small>Learn</small></div><div><b>03</b><small>Progress</small></div></div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="section-heading"><span class="eyebrow">ONLINE SERVICES</span><h2>Everything in one place</h2><p>Quick access to the services students use most.</p></div>
+  <div class="service-grid">
+    <button class="service" data-open="admission"><span>📝</span><b>Online Admission</b><small>Submit an admission enquiry</small></button>
+    <button class="service" data-open="login"><span>👤</span><b>Student Dashboard</b><small>Access your student area</small></button>
+    <button class="service" data-open="admit"><span>🎫</span><b>Admit Card</b><small>Demo admit-card lookup</small></button>
+    <button class="service" data-open="result"><span>📊</span><b>Exam & Result</b><small>Check examination updates</small></button>
+    <button class="service" data-open="certificate"><span>📜</span><b>Certificate Verification</b><small>Verify a certificate number</small></button>
+    <button class="service" data-open="payment"><span>💳</span><b>Fee & Payment</b><small>View payment information</small></button>
+  </div>
+</section>
+
+<section class="section courses" id="courses">
+  <div class="section-heading"><span class="eyebrow">LEARNING</span><h2>Explore Our Courses</h2><p>Course information can be updated by the institute administrator.</p></div>
+  <div class="course-grid">
+    <article class="course"><div class="course-icon">🩺</div><span class="tag">HEALTH EDUCATION</span><h3>Health Education Programs</h3><p>Foundational health knowledge and awareness learning.</p><button class="text-btn" data-open="admission">Enquire now →</button></article>
+    <article class="course"><div class="course-icon">🧪</div><span class="tag">PARAMEDICAL LEARNING</span><h3>Paramedical Studies</h3><p>Explore course details, eligibility and training information.</p><button class="text-btn" data-open="admission">Enquire now →</button></article>
+    <article class="course"><div class="course-icon">📚</div><span class="tag">SKILL DEVELOPMENT</span><h3>Skill Development</h3><p>Build knowledge through structured educational programs.</p><button class="text-btn" data-open="admission">Enquire now →</button></article>
+  </div>
+  <p class="notice"><b>Note:</b> Course recognition, eligibility, duration and fees must be confirmed by the institute before publication.</p>
+</section>
+
+<section class="cta" id="about"><div><span class="eyebrow">SMILE INDIA HEALTH EDUCATION</span><h2>Education that helps you move forward.</h2><p>Use the portal to explore courses and send an admission enquiry.</p></div><button class="btn btn-white" data-open="admission">Get Started</button></section>
+
+<section class="section contact" id="contact">
+  <div><span class="eyebrow">GET IN TOUCH</span><h2>Contact the Institute</h2><p>Replace these demo contact details with your verified institute information.</p></div>
+  <div class="contact-box"><b>Smile India Health Education</b><p>Email: Add official email address</p><p>Phone: Add official contact number</p><p>Address: Add institute address</p></div>
+</section>
+</main>
+<footer><span>© <span id="year"></span> Smile India Health Education</span><span>Learning • Training • Growth</span></footer>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="closeModal" aria-label="Close">×</button><h2 id="modalTitle">Student Service</h2><div id="modalBody"></div>
+  </section>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
